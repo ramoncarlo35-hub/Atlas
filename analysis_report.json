@@ -1,6 +1,6 @@
 {
   "capital_eur": 40.0,
-  "total_samples": 540,
+  "total_samples": 501,
   "scenarios": {
     "standard": {
       "scenario": "OKX standard EEA + Kraken Tier 1",
@@ -8,38 +8,38 @@
       "kraken_taker_fee_pct": 0.8,
       "total_taker_fee_pct": 1.15,
       "okx_to_kraken": {
-        "samples": 540,
-        "positive_samples": 99,
-        "max_gross_spread_pct": 0.03138160025915128,
-        "mean_gross_spread_pct": -0.009205544614387332,
-        "median_gross_spread_pct": -0.0069627083703782304,
-        "p95_gross_spread_pct": 0.016599425497926264,
+        "samples": 501,
+        "positive_samples": 42,
+        "max_gross_spread_pct": 0.022186320721418473,
+        "mean_gross_spread_pct": -0.015283144658182457,
+        "median_gross_spread_pct": -0.01391179518610389,
+        "p95_gross_spread_pct": 0.0018916464891023958,
         "best_trade": {
           "buy_exchange": "OKX",
           "sell_exchange": "Kraken",
-          "buy_price": 49392.0,
-          "sell_price": 49407.5,
-          "quantity": 0.0008098477486232588,
+          "buy_price": 49580.1,
+          "sell_price": 49591.1,
+          "quantity": 0.0008067752989606718,
           "capital_used": 40.0,
-          "gross_spread_pct": 0.03138160025915128,
-          "gross_profit": 0.012552640103656643,
+          "gross_spread_pct": 0.022186320721418473,
+          "gross_profit": 0.008874528288572492,
           "buy_fee": 0.13999999999999999,
-          "sell_fee": 0.32010042112082926,
-          "net_profit": -0.44754778101717263,
-          "net_profit_pct": -1.1188694525429315
+          "sell_fee": 0.3200709962263086,
+          "net_profit": -0.45119646793773605,
+          "net_profit_pct": -1.1279911698443401
         },
         "thresholds": {
           "0.00%": {
-            "count": 127,
-            "max_net_profit": -0.44754778101717263
+            "count": 49,
+            "max_net_profit": -0.011618340469999917
           },
           "0.01%": {
-            "count": 48,
-            "max_net_profit": -0.44754778101717263
+            "count": 8,
+            "max_net_profit": -0.45119646793773605
           },
           "0.02%": {
-            "count": 14,
-            "max_net_profit": -0.44754778101717263
+            "count": 1,
+            "max_net_profit": -0.45119646793773605
           },
           "0.05%": {
             "count": 0,
@@ -64,106 +64,106 @@
         },
         "by_pair": {
           "BTC/USDT": {
-            "samples": 180,
-            "positive_samples": 72,
-            "max_gross_spread_pct": 0.03138160025915128,
-            "mean_gross_spread_pct": 0.001655220186515509,
-            "median_gross_spread_pct": -0.001821233785801573,
-            "p95_gross_spread_pct": 0.023078978694461565,
+            "samples": 167,
+            "positive_samples": 20,
+            "max_gross_spread_pct": 0.022186320721418473,
+            "mean_gross_spread_pct": -0.011263290700358199,
+            "median_gross_spread_pct": -0.011093093238457133,
+            "p95_gross_spread_pct": 0.0027016622877223074,
             "best_trade": {
               "buy_exchange": "OKX",
               "sell_exchange": "Kraken",
-              "buy_price": 49392.0,
-              "sell_price": 49407.5,
-              "quantity": 0.0008098477486232588,
+              "buy_price": 49580.1,
+              "sell_price": 49591.1,
+              "quantity": 0.0008067752989606718,
               "capital_used": 40.0,
-              "gross_spread_pct": 0.03138160025915128,
-              "gross_profit": 0.012552640103656643,
+              "gross_spread_pct": 0.022186320721418473,
+              "gross_profit": 0.008874528288572492,
               "buy_fee": 0.13999999999999999,
-              "sell_fee": 0.32010042112082926,
-              "net_profit": -0.44754778101717263,
-              "net_profit_pct": -1.1188694525429315
+              "sell_fee": 0.3200709962263086,
+              "net_profit": -0.45119646793773605,
+              "net_profit_pct": -1.1279911698443401
             }
           },
           "ETH/USDT": {
-            "samples": 180,
-            "positive_samples": 26,
-            "max_gross_spread_pct": 0.024678077641035218,
-            "mean_gross_spread_pct": -0.007321584898170472,
-            "median_gross_spread_pct": -0.006334526335801882,
-            "p95_gross_spread_pct": 0.0045880619422309634,
+            "samples": 167,
+            "positive_samples": 20,
+            "max_gross_spread_pct": 0.017666841231881877,
+            "mean_gross_spread_pct": -0.007970638965290107,
+            "median_gross_spread_pct": -0.007573175811269572,
+            "p95_gross_spread_pct": 0.004225887784878233,
             "best_trade": {
               "buy_exchange": "OKX",
               "sell_exchange": "Kraken",
-              "buy_price": 1580.35,
-              "sell_price": 1580.74,
-              "quantity": 0.02531084886259373,
+              "buy_price": 1584.89,
+              "sell_price": 1585.17,
+              "quantity": 0.02523834461697657,
               "capital_used": 40.0,
-              "gross_spread_pct": 0.024678077641035218,
-              "gross_profit": 0.009871231056415297,
+              "gross_spread_pct": 0.017666841231881877,
+              "gross_profit": 0.007066736492753023,
               "buy_fee": 0.13999999999999999,
-              "sell_fee": 0.32007896984845136,
-              "net_profit": -0.450207738792036,
-              "net_profit_pct": -1.12551934698009
+              "sell_fee": 0.32005653389194205,
+              "net_profit": -0.452989797399189,
+              "net_profit_pct": -1.1324744934979725
             }
           },
           "SOL/USDT": {
-            "samples": 180,
-            "positive_samples": 1,
-            "max_gross_spread_pct": 0.016600265604246364,
-            "mean_gross_spread_pct": -0.021950269131507032,
-            "median_gross_spread_pct": -0.01660302174995519,
-            "p95_gross_spread_pct": 0.0,
+            "samples": 167,
+            "positive_samples": 2,
+            "max_gross_spread_pct": 0.0165809981760869,
+            "mean_gross_spread_pct": -0.026615504308899064,
+            "median_gross_spread_pct": -0.03315649867374523,
+            "p95_gross_spread_pct": -0.016572754391788392,
             "best_trade": {
               "buy_exchange": "OKX",
               "sell_exchange": "Kraken",
-              "buy_price": 60.24,
-              "sell_price": 60.25,
-              "quantity": 0.6640106241699867,
+              "buy_price": 60.31,
+              "sell_price": 60.32,
+              "quantity": 0.663239927043608,
               "capital_used": 40.0,
-              "gross_spread_pct": 0.016600265604246364,
-              "gross_profit": 0.006640106241697197,
+              "gross_spread_pct": 0.0165809981760869,
+              "gross_profit": 0.006632399270436906,
               "buy_fee": 0.13999999999999999,
-              "sell_fee": 0.3200531208499336,
-              "net_profit": -0.45341301460823635,
-              "net_profit_pct": -1.1335325365205908
+              "sell_fee": 0.3200530591941635,
+              "net_profit": -0.4534206599237266,
+              "net_profit_pct": -1.1335516498093163
             }
           }
         }
       },
       "kraken_to_okx": {
-        "samples": 540,
-        "positive_samples": 23,
-        "max_gross_spread_pct": 0.027841757574227046,
-        "mean_gross_spread_pct": -0.021071776613580045,
-        "median_gross_spread_pct": -0.019423742613242326,
-        "p95_gross_spread_pct": -0.000601353361564773,
+        "samples": 501,
+        "positive_samples": 56,
+        "max_gross_spread_pct": 0.027212255593630316,
+        "mean_gross_spread_pct": -0.01539746696725656,
+        "median_gross_spread_pct": -0.010478737231566723,
+        "p95_gross_spread_pct": 0.004418550336752639,
         "best_trade": {
           "buy_exchange": "Kraken",
           "sell_exchange": "OKX",
-          "buy_price": 1580.36,
-          "sell_price": 1580.8,
-          "quantity": 0.025310688703839634,
+          "buy_price": 49610.0,
+          "sell_price": 49623.5,
+          "quantity": 0.0008062890546260835,
           "capital_used": 40.0,
-          "gross_spread_pct": 0.027841757574227046,
-          "gross_profit": 0.01113670302969183,
+          "gross_spread_pct": 0.027212255593630316,
+          "gross_profit": 0.010884902237449978,
           "buy_fee": 0.32,
-          "sell_fee": 0.1400389784606039,
-          "net_profit": -0.4489022754309121,
-          "net_profit_pct": -1.1222556885772803
+          "sell_fee": 0.14003809715783105,
+          "net_profit": -0.4491531949203811,
+          "net_profit_pct": -1.1228829873009527
         },
         "thresholds": {
           "0.00%": {
-            "count": 27,
-            "max_net_profit": -0.4489022754309121
+            "count": 62,
+            "max_net_profit": -0.00014527359999999938
           },
           "0.01%": {
-            "count": 5,
-            "max_net_profit": -0.4489022754309121
+            "count": 14,
+            "max_net_profit": -0.4491531949203811
           },
           "0.02%": {
-            "count": 1,
-            "max_net_profit": -0.4489022754309121
+            "count": 4,
+            "max_net_profit": -0.4491531949203811
           },
           "0.05%": {
             "count": 0,
@@ -188,69 +188,69 @@
         },
         "by_pair": {
           "BTC/USDT": {
-            "samples": 180,
-            "positive_samples": 2,
-            "max_gross_spread_pct": 0.002226121307418336,
-            "mean_gross_spread_pct": -0.02023598782796602,
-            "median_gross_spread_pct": -0.019428341395529045,
-            "p95_gross_spread_pct": -0.004826618110991169,
+            "samples": 167,
+            "positive_samples": 22,
+            "max_gross_spread_pct": 0.027212255593630316,
+            "mean_gross_spread_pct": -0.007925590026484325,
+            "median_gross_spread_pct": -0.007058287336827522,
+            "p95_gross_spread_pct": 0.003509763278075558,
             "best_trade": {
               "buy_exchange": "Kraken",
               "sell_exchange": "OKX",
-              "buy_price": 49413.3,
-              "sell_price": 49414.4,
-              "quantity": 0.0008094986572441022,
+              "buy_price": 49610.0,
+              "sell_price": 49623.5,
+              "quantity": 0.0008062890546260835,
               "capital_used": 40.0,
-              "gross_spread_pct": 0.002226121307418336,
-              "gross_profit": 0.0008904485229663806,
+              "gross_spread_pct": 0.027212255593630316,
+              "gross_profit": 0.010884902237449978,
               "buy_fee": 0.32,
-              "sell_fee": 0.14000311656983036,
-              "net_profit": -0.459112668046864,
-              "net_profit_pct": -1.14778167011716
+              "sell_fee": 0.14003809715783105,
+              "net_profit": -0.4491531949203811,
+              "net_profit_pct": -1.1228829873009527
             }
           },
           "ETH/USDT": {
-            "samples": 180,
-            "positive_samples": 21,
-            "max_gross_spread_pct": 0.027841757574227046,
-            "mean_gross_spread_pct": -0.008863915394139688,
-            "median_gross_spread_pct": -0.007595128990614841,
-            "p95_gross_spread_pct": 0.003261213522250524,
+            "samples": 167,
+            "positive_samples": 32,
+            "max_gross_spread_pct": 0.026486224010397276,
+            "mean_gross_spread_pct": -0.005302492349212955,
+            "median_gross_spread_pct": -0.005048879464309297,
+            "p95_gross_spread_pct": 0.00694070690125282,
             "best_trade": {
               "buy_exchange": "Kraken",
               "sell_exchange": "OKX",
-              "buy_price": 1580.36,
-              "sell_price": 1580.8,
-              "quantity": 0.025310688703839634,
+              "buy_price": 1585.73,
+              "sell_price": 1586.15,
+              "quantity": 0.025224975247993036,
               "capital_used": 40.0,
-              "gross_spread_pct": 0.027841757574227046,
-              "gross_profit": 0.01113670302969183,
+              "gross_spread_pct": 0.026486224010397276,
+              "gross_profit": 0.010594489604159207,
               "buy_fee": 0.32,
-              "sell_fee": 0.1400389784606039,
-              "net_profit": -0.4489022754309121,
-              "net_profit_pct": -1.1222556885772803
+              "sell_fee": 0.14003708071361454,
+              "net_profit": -0.44944259110945534,
+              "net_profit_pct": -1.1236064777736383
             }
           },
           "SOL/USDT": {
-            "samples": 180,
-            "positive_samples": 0,
-            "max_gross_spread_pct": 0.0,
-            "mean_gross_spread_pct": -0.034115426618634426,
-            "median_gross_spread_pct": -0.033200531208504525,
-            "p95_gross_spread_pct": -0.016600127842717288,
+            "samples": 167,
+            "positive_samples": 2,
+            "max_gross_spread_pct": 0.016572754391776617,
+            "mean_gross_spread_pct": -0.0329643185260724,
+            "median_gross_spread_pct": -0.03316749585405642,
+            "p95_gross_spread_pct": -0.01657907398863631,
             "best_trade": {
               "buy_exchange": "Kraken",
               "sell_exchange": "OKX",
-              "buy_price": 60.22,
-              "sell_price": 60.22,
-              "quantity": 0.6642311524410495,
+              "buy_price": 60.34,
+              "sell_price": 60.35,
+              "quantity": 0.6629101756711965,
               "capital_used": 40.0,
-              "gross_spread_pct": 0.0,
-              "gross_profit": 0.0,
+              "gross_spread_pct": 0.016572754391776617,
+              "gross_profit": 0.006629101756708167,
               "buy_fee": 0.32,
-              "sell_fee": 0.13999999999999999,
-              "net_profit": -0.45999999999999996,
-              "net_profit_pct": -1.15
+              "sell_fee": 0.14002320185614847,
+              "net_profit": -0.4533941000994403,
+              "net_profit_pct": -1.1334852502486008
             }
           }
         }
@@ -262,38 +262,38 @@
       "kraken_taker_fee_pct": 0.8,
       "total_taker_fee_pct": 0.9,
       "okx_to_kraken": {
-        "samples": 540,
-        "positive_samples": 99,
-        "max_gross_spread_pct": 0.03138160025915128,
-        "mean_gross_spread_pct": -0.009205544614387332,
-        "median_gross_spread_pct": -0.0069627083703782304,
-        "p95_gross_spread_pct": 0.016599425497926264,
+        "samples": 501,
+        "positive_samples": 42,
+        "max_gross_spread_pct": 0.022186320721418473,
+        "mean_gross_spread_pct": -0.015283144658182457,
+        "median_gross_spread_pct": -0.01391179518610389,
+        "p95_gross_spread_pct": 0.0018916464891023958,
         "best_trade": {
           "buy_exchange": "OKX",
           "sell_exchange": "Kraken",
-          "buy_price": 49392.0,
-          "sell_price": 49407.5,
-          "quantity": 0.0008098477486232588,
+          "buy_price": 49580.1,
+          "sell_price": 49591.1,
+          "quantity": 0.0008067752989606718,
           "capital_used": 40.0,
-          "gross_spread_pct": 0.03138160025915128,
-          "gross_profit": 0.012552640103656643,
+          "gross_spread_pct": 0.022186320721418473,
+          "gross_profit": 0.008874528288572492,
           "buy_fee": 0.04,
-          "sell_fee": 0.32010042112082926,
-          "net_profit": -0.3475477810171726,
-          "net_profit_pct": -0.8688694525429315
+          "sell_fee": 0.3200709962263086,
+          "net_profit": -0.35119646793773607,
+          "net_profit_pct": -0.8779911698443401
         },
         "thresholds": {
           "0.00%": {
-            "count": 127,
-            "max_net_profit": -0.3475477810171726
+            "count": 49,
+            "max_net_profit": -0.009091238419999918
           },
           "0.01%": {
-            "count": 48,
-            "max_net_profit": -0.3475477810171726
+            "count": 8,
+            "max_net_profit": -0.35119646793773607
           },
           "0.02%": {
-            "count": 14,
-            "max_net_profit": -0.3475477810171726
+            "count": 1,
+            "max_net_profit": -0.35119646793773607
           },
           "0.05%": {
             "count": 0,
@@ -318,106 +318,106 @@
         },
         "by_pair": {
           "BTC/USDT": {
-            "samples": 180,
-            "positive_samples": 72,
-            "max_gross_spread_pct": 0.03138160025915128,
-            "mean_gross_spread_pct": 0.001655220186515509,
-            "median_gross_spread_pct": -0.001821233785801573,
-            "p95_gross_spread_pct": 0.023078978694461565,
+            "samples": 167,
+            "positive_samples": 20,
+            "max_gross_spread_pct": 0.022186320721418473,
+            "mean_gross_spread_pct": -0.011263290700358199,
+            "median_gross_spread_pct": -0.011093093238457133,
+            "p95_gross_spread_pct": 0.0027016622877223074,
             "best_trade": {
               "buy_exchange": "OKX",
               "sell_exchange": "Kraken",
-              "buy_price": 49392.0,
-              "sell_price": 49407.5,
-              "quantity": 0.0008098477486232588,
+              "buy_price": 49580.1,
+              "sell_price": 49591.1,
+              "quantity": 0.0008067752989606718,
               "capital_used": 40.0,
-              "gross_spread_pct": 0.03138160025915128,
-              "gross_profit": 0.012552640103656643,
+              "gross_spread_pct": 0.022186320721418473,
+              "gross_profit": 0.008874528288572492,
               "buy_fee": 0.04,
-              "sell_fee": 0.32010042112082926,
-              "net_profit": -0.3475477810171726,
-              "net_profit_pct": -0.8688694525429315
+              "sell_fee": 0.3200709962263086,
+              "net_profit": -0.35119646793773607,
+              "net_profit_pct": -0.8779911698443401
             }
           },
           "ETH/USDT": {
-            "samples": 180,
-            "positive_samples": 26,
-            "max_gross_spread_pct": 0.024678077641035218,
-            "mean_gross_spread_pct": -0.007321584898170472,
-            "median_gross_spread_pct": -0.006334526335801882,
-            "p95_gross_spread_pct": 0.0045880619422309634,
+            "samples": 167,
+            "positive_samples": 20,
+            "max_gross_spread_pct": 0.017666841231881877,
+            "mean_gross_spread_pct": -0.007970638965290107,
+            "median_gross_spread_pct": -0.007573175811269572,
+            "p95_gross_spread_pct": 0.004225887784878233,
             "best_trade": {
               "buy_exchange": "OKX",
               "sell_exchange": "Kraken",
-              "buy_price": 1580.35,
-              "sell_price": 1580.74,
-              "quantity": 0.02531084886259373,
+              "buy_price": 1584.89,
+              "sell_price": 1585.17,
+              "quantity": 0.02523834461697657,
               "capital_used": 40.0,
-              "gross_spread_pct": 0.024678077641035218,
-              "gross_profit": 0.009871231056415297,
+              "gross_spread_pct": 0.017666841231881877,
+              "gross_profit": 0.007066736492753023,
               "buy_fee": 0.04,
-              "sell_fee": 0.32007896984845136,
-              "net_profit": -0.35020773879203604,
-              "net_profit_pct": -0.8755193469800902
+              "sell_fee": 0.32005653389194205,
+              "net_profit": -0.352989797399189,
+              "net_profit_pct": -0.8824744934979725
             }
           },
           "SOL/USDT": {
-            "samples": 180,
-            "positive_samples": 1,
-            "max_gross_spread_pct": 0.016600265604246364,
-            "mean_gross_spread_pct": -0.021950269131507032,
-            "median_gross_spread_pct": -0.01660302174995519,
-            "p95_gross_spread_pct": 0.0,
+            "samples": 167,
+            "positive_samples": 2,
+            "max_gross_spread_pct": 0.0165809981760869,
+            "mean_gross_spread_pct": -0.026615504308899064,
+            "median_gross_spread_pct": -0.03315649867374523,
+            "p95_gross_spread_pct": -0.016572754391788392,
             "best_trade": {
               "buy_exchange": "OKX",
               "sell_exchange": "Kraken",
-              "buy_price": 60.24,
-              "sell_price": 60.25,
-              "quantity": 0.6640106241699867,
+              "buy_price": 60.31,
+              "sell_price": 60.32,
+              "quantity": 0.663239927043608,
               "capital_used": 40.0,
-              "gross_spread_pct": 0.016600265604246364,
-              "gross_profit": 0.006640106241697197,
+              "gross_spread_pct": 0.0165809981760869,
+              "gross_profit": 0.006632399270436906,
               "buy_fee": 0.04,
-              "sell_fee": 0.3200531208499336,
-              "net_profit": -0.3534130146082364,
-              "net_profit_pct": -0.8835325365205908
+              "sell_fee": 0.3200530591941635,
+              "net_profit": -0.35342065992372657,
+              "net_profit_pct": -0.8835516498093163
             }
           }
         }
       },
       "kraken_to_okx": {
-        "samples": 540,
-        "positive_samples": 23,
-        "max_gross_spread_pct": 0.027841757574227046,
-        "mean_gross_spread_pct": -0.021071776613580045,
-        "median_gross_spread_pct": -0.019423742613242326,
-        "p95_gross_spread_pct": -0.000601353361564773,
+        "samples": 501,
+        "positive_samples": 56,
+        "max_gross_spread_pct": 0.027212255593630316,
+        "mean_gross_spread_pct": -0.01539746696725656,
+        "median_gross_spread_pct": -0.010478737231566723,
+        "p95_gross_spread_pct": 0.004418550336752639,
         "best_trade": {
           "buy_exchange": "Kraken",
           "sell_exchange": "OKX",
-          "buy_price": 1580.36,
-          "sell_price": 1580.8,
-          "quantity": 0.025310688703839634,
+          "buy_price": 49610.0,
+          "sell_price": 49623.5,
+          "quantity": 0.0008062890546260835,
           "capital_used": 40.0,
-          "gross_spread_pct": 0.027841757574227046,
-          "gross_profit": 0.01113670302969183,
+          "gross_spread_pct": 0.027212255593630316,
+          "gross_profit": 0.010884902237449978,
           "buy_fee": 0.32,
-          "sell_fee": 0.04001113670302969,
-          "net_profit": -0.34887443367333787,
-          "net_profit_pct": -0.8721860841833446
+          "sell_fee": 0.04001088490223745,
+          "net_profit": -0.34912598266478745,
+          "net_profit_pct": -0.8728149566619686
         },
         "thresholds": {
           "0.00%": {
-            "count": 27,
-            "max_net_profit": -0.34887443367333787
+            "count": 62,
+            "max_net_profit": -0.00011358719999999937
           },
           "0.01%": {
-            "count": 5,
-            "max_net_profit": -0.34887443367333787
+            "count": 14,
+            "max_net_profit": -0.34912598266478745
           },
           "0.02%": {
-            "count": 1,
-            "max_net_profit": -0.34887443367333787
+            "count": 4,
+            "max_net_profit": -0.34912598266478745
           },
           "0.05%": {
             "count": 0,
@@ -442,69 +442,69 @@
         },
         "by_pair": {
           "BTC/USDT": {
-            "samples": 180,
-            "positive_samples": 2,
-            "max_gross_spread_pct": 0.002226121307418336,
-            "mean_gross_spread_pct": -0.02023598782796602,
-            "median_gross_spread_pct": -0.019428341395529045,
-            "p95_gross_spread_pct": -0.004826618110991169,
+            "samples": 167,
+            "positive_samples": 22,
+            "max_gross_spread_pct": 0.027212255593630316,
+            "mean_gross_spread_pct": -0.007925590026484325,
+            "median_gross_spread_pct": -0.007058287336827522,
+            "p95_gross_spread_pct": 0.003509763278075558,
             "best_trade": {
               "buy_exchange": "Kraken",
               "sell_exchange": "OKX",
-              "buy_price": 49413.3,
-              "sell_price": 49414.4,
-              "quantity": 0.0008094986572441022,
+              "buy_price": 49610.0,
+              "sell_price": 49623.5,
+              "quantity": 0.0008062890546260835,
               "capital_used": 40.0,
-              "gross_spread_pct": 0.002226121307418336,
-              "gross_profit": 0.0008904485229663806,
+              "gross_spread_pct": 0.027212255593630316,
+              "gross_profit": 0.010884902237449978,
               "buy_fee": 0.32,
-              "sell_fee": 0.040000890448522966,
-              "net_profit": -0.3591104419255566,
-              "net_profit_pct": -0.8977761048138914
+              "sell_fee": 0.04001088490223745,
+              "net_profit": -0.34912598266478745,
+              "net_profit_pct": -0.8728149566619686
             }
           },
           "ETH/USDT": {
-            "samples": 180,
-            "positive_samples": 21,
-            "max_gross_spread_pct": 0.027841757574227046,
-            "mean_gross_spread_pct": -0.008863915394139688,
-            "median_gross_spread_pct": -0.007595128990614841,
-            "p95_gross_spread_pct": 0.003261213522250524,
+            "samples": 167,
+            "positive_samples": 32,
+            "max_gross_spread_pct": 0.026486224010397276,
+            "mean_gross_spread_pct": -0.005302492349212955,
+            "median_gross_spread_pct": -0.005048879464309297,
+            "p95_gross_spread_pct": 0.00694070690125282,
             "best_trade": {
               "buy_exchange": "Kraken",
               "sell_exchange": "OKX",
-              "buy_price": 1580.36,
-              "sell_price": 1580.8,
-              "quantity": 0.025310688703839634,
+              "buy_price": 1585.73,
+              "sell_price": 1586.15,
+              "quantity": 0.025224975247993036,
               "capital_used": 40.0,
-              "gross_spread_pct": 0.027841757574227046,
-              "gross_profit": 0.01113670302969183,
+              "gross_spread_pct": 0.026486224010397276,
+              "gross_profit": 0.010594489604159207,
               "buy_fee": 0.32,
-              "sell_fee": 0.04001113670302969,
-              "net_profit": -0.34887443367333787,
-              "net_profit_pct": -0.8721860841833446
+              "sell_fee": 0.04001059448960416,
+              "net_profit": -0.34941610488544494,
+              "net_profit_pct": -0.8735402622136124
             }
           },
           "SOL/USDT": {
-            "samples": 180,
-            "positive_samples": 0,
-            "max_gross_spread_pct": 0.0,
-            "mean_gross_spread_pct": -0.034115426618634426,
-            "median_gross_spread_pct": -0.033200531208504525,
-            "p95_gross_spread_pct": -0.016600127842717288,
+            "samples": 167,
+            "positive_samples": 2,
+            "max_gross_spread_pct": 0.016572754391776617,
+            "mean_gross_spread_pct": -0.0329643185260724,
+            "median_gross_spread_pct": -0.03316749585405642,
+            "p95_gross_spread_pct": -0.01657907398863631,
             "best_trade": {
               "buy_exchange": "Kraken",
               "sell_exchange": "OKX",
-              "buy_price": 60.22,
-              "sell_price": 60.22,
-              "quantity": 0.6642311524410495,
+              "buy_price": 60.34,
+              "sell_price": 60.35,
+              "quantity": 0.6629101756711965,
               "capital_used": 40.0,
-              "gross_spread_pct": 0.0,
-              "gross_profit": 0.0,
+              "gross_spread_pct": 0.016572754391776617,
+              "gross_profit": 0.006629101756708167,
               "buy_fee": 0.32,
-              "sell_fee": 0.04,
-              "net_profit": -0.36,
-              "net_profit_pct": -0.8999999999999999
+              "sell_fee": 0.04000662910175671,
+              "net_profit": -0.35337752734504857,
+              "net_profit_pct": -0.8834438183626215
             }
           }
         }
