@@ -4,7 +4,7 @@ Capital de prueba: **40.00 €**
 
 El análisis utiliza únicamente el primer nivel del libro recogido por Atlas. No se descuenta slippage.
 
-Total de muestras: **465**
+Total de muestras: **516**
 
 ## OKX standard EEA + Kraken Tier 1
 
@@ -14,28 +14,28 @@ Total de muestras: **465**
 
 ### OKX TO KRAKEN
 
-- Muestras: **465**
-- Muestras con spread positivo: **73**
-- Spread máximo: **0.027871%**
-- Spread medio: **-0.014673%**
-- Spread mediano: **-0.010170%**
-- Percentil 95: **0.006483%**
+- Muestras: **516**
+- Muestras con spread positivo: **104**
+- Spread máximo: **0.029389%**
+- Spread medio: **-0.010044%**
+- Spread mediano: **-0.008892%**
+- Percentil 95: **0.007628%**
 
 **Mejor oportunidad bruta:**
 
-- Compra: OKX @ 1542.81
-- Venta: Kraken @ 1543.24
+- Compra: OKX @ 48657.8
+- Venta: Kraken @ 48672.1
 - Capital utilizado: 40.0000 €
-- Spread bruto: 0.027871%
-- Beneficio bruto: 0.011148 €
-- Beneficio neto: -0.448941 €
-- Rentabilidad neta: -1.122352%
+- Spread bruto: 0.029389%
+- Beneficio bruto: 0.011756 €
+- Beneficio neto: -0.448338 €
+- Rentabilidad neta: -1.120846%
 
 | Umbral bruto | Nº muestras | Mejor neto (€) |
 |---:|---:|---:|
-| 0.00% | 78 | -0.007930 |
-| 0.01% | 10 | -0.448941 |
-| 0.02% | 2 | -0.448941 |
+| 0.00% | 124 | -0.055978 |
+| 0.01% | 16 | -0.106089 |
+| 0.02% | 2 | -0.448338 |
 | 0.05% | 0 | — |
 | 0.10% | 0 | — |
 | 0.20% | 0 | — |
@@ -44,34 +44,34 @@ Total de muestras: **465**
 
 | Par | Muestras | Positivas | Máx. bruto | Mediana |
 |---|---:|---:|---:|---:|
-| BTC/USDT | 155 | 14 | 0.022427% | -0.008929% |
-| ETH/USDT | 155 | 59 | 0.027871% | -0.001947% |
-| SOL/USDT | 155 | 0 | 0.000000% | -0.033591% |
+| BTC/USDT | 172 | 24 | 0.029389% | -0.008232% |
+| ETH/USDT | 172 | 80 | 0.020943% | 0.000000% |
+| SOL/USDT | 172 | 0 | 0.000000% | -0.016658% |
 
 ### KRAKEN TO OKX
 
-- Muestras: **465**
-- Muestras con spread positivo: **16**
-- Spread máximo: **0.014527%**
-- Spread medio: **-0.016701%**
-- Spread mediano: **-0.014318%**
-- Percentil 95: **-0.001453%**
+- Muestras: **516**
+- Muestras con spread positivo: **12**
+- Spread máximo: **0.022847%**
+- Spread medio: **-0.017897%**
+- Spread mediano: **-0.016636%**
+- Percentil 95: **-0.001842%**
 
 **Mejor oportunidad bruta:**
 
-- Compra: Kraken @ 48185.7
-- Venta: OKX @ 48192.7
+- Compra: Kraken @ 1575.73
+- Venta: OKX @ 1576.09
 - Capital utilizado: 40.0000 €
-- Spread bruto: 0.014527%
-- Beneficio bruto: 0.005811 €
-- Beneficio neto: -0.454209 €
-- Rentabilidad neta: -1.135524%
+- Spread bruto: 0.022847%
+- Beneficio bruto: 0.009139 €
+- Beneficio neto: -0.450893 €
+- Rentabilidad neta: -1.127233%
 
 | Umbral bruto | Nº muestras | Mejor neto (€) |
 |---:|---:|---:|
-| 0.00% | 17 | -0.054822 |
-| 0.01% | 5 | -0.054822 |
-| 0.02% | 0 | — |
+| 0.00% | 20 | -0.317918 |
+| 0.01% | 3 | -0.450893 |
+| 0.02% | 2 | -0.450893 |
 | 0.05% | 0 | — |
 | 0.10% | 0 | — |
 | 0.20% | 0 | — |
@@ -80,9 +80,9 @@ Total de muestras: **465**
 
 | Par | Muestras | Positivas | Máx. bruto | Mediana |
 |---|---:|---:|---:|---:|
-| BTC/USDT | 155 | 10 | 0.014527% | -0.008510% |
-| ETH/USDT | 155 | 6 | 0.011667% | -0.011026% |
-| SOL/USDT | 155 | 0 | -0.016784% | -0.033580% |
+| BTC/USDT | 172 | 8 | 0.020379% | -0.011520% |
+| ETH/USDT | 172 | 4 | 0.022847% | -0.012075% |
+| SOL/USDT | 172 | 0 | 0.000000% | -0.033261% |
 
 ## OKX X-Perps standard + Kraken Tier 1
 
@@ -92,28 +92,28 @@ Total de muestras: **465**
 
 ### OKX TO KRAKEN
 
-- Muestras: **465**
-- Muestras con spread positivo: **73**
-- Spread máximo: **0.027871%**
-- Spread medio: **-0.014673%**
-- Spread mediano: **-0.010170%**
-- Percentil 95: **0.006483%**
+- Muestras: **516**
+- Muestras con spread positivo: **104**
+- Spread máximo: **0.029389%**
+- Spread medio: **-0.010044%**
+- Spread mediano: **-0.008892%**
+- Percentil 95: **0.007628%**
 
 **Mejor oportunidad bruta:**
 
-- Compra: OKX @ 1542.81
-- Venta: Kraken @ 1543.24
+- Compra: OKX @ 48657.8
+- Venta: Kraken @ 48672.1
 - Capital utilizado: 40.0000 €
-- Spread bruto: 0.027871%
-- Beneficio bruto: 0.011148 €
-- Beneficio neto: -0.348941 €
-- Rentabilidad neta: -0.872352%
+- Spread bruto: 0.029389%
+- Beneficio bruto: 0.011756 €
+- Beneficio neto: -0.348338 €
+- Rentabilidad neta: -0.870846%
 
 | Umbral bruto | Nº muestras | Mejor neto (€) |
 |---:|---:|---:|
-| 0.00% | 78 | -0.006202 |
-| 0.01% | 10 | -0.348941 |
-| 0.02% | 2 | -0.348941 |
+| 0.00% | 124 | -0.043808 |
+| 0.01% | 16 | -0.082822 |
+| 0.02% | 2 | -0.348338 |
 | 0.05% | 0 | — |
 | 0.10% | 0 | — |
 | 0.20% | 0 | — |
@@ -122,34 +122,34 @@ Total de muestras: **465**
 
 | Par | Muestras | Positivas | Máx. bruto | Mediana |
 |---|---:|---:|---:|---:|
-| BTC/USDT | 155 | 14 | 0.022427% | -0.008929% |
-| ETH/USDT | 155 | 59 | 0.027871% | -0.001947% |
-| SOL/USDT | 155 | 0 | 0.000000% | -0.033591% |
+| BTC/USDT | 172 | 24 | 0.029389% | -0.008232% |
+| ETH/USDT | 172 | 80 | 0.020943% | 0.000000% |
+| SOL/USDT | 172 | 0 | 0.000000% | -0.016658% |
 
 ### KRAKEN TO OKX
 
-- Muestras: **465**
-- Muestras con spread positivo: **16**
-- Spread máximo: **0.014527%**
-- Spread medio: **-0.016701%**
-- Spread mediano: **-0.014318%**
-- Percentil 95: **-0.001453%**
+- Muestras: **516**
+- Muestras con spread positivo: **12**
+- Spread máximo: **0.022847%**
+- Spread medio: **-0.017897%**
+- Spread mediano: **-0.016636%**
+- Percentil 95: **-0.001842%**
 
 **Mejor oportunidad bruta:**
 
-- Compra: Kraken @ 48185.7
-- Venta: OKX @ 48192.7
+- Compra: Kraken @ 1575.73
+- Venta: OKX @ 1576.09
 - Capital utilizado: 40.0000 €
-- Spread bruto: 0.014527%
-- Beneficio bruto: 0.005811 €
-- Beneficio neto: -0.354195 €
-- Rentabilidad neta: -0.885487%
+- Spread bruto: 0.022847%
+- Beneficio bruto: 0.009139 €
+- Beneficio neto: -0.350871 €
+- Rentabilidad neta: -0.877176%
 
 | Umbral bruto | Nº muestras | Mejor neto (€) |
 |---:|---:|---:|
-| 0.00% | 17 | -0.042788 |
-| 0.01% | 5 | -0.042788 |
-| 0.02% | 0 | — |
+| 0.00% | 20 | -0.248806 |
+| 0.01% | 3 | -0.350871 |
+| 0.02% | 2 | -0.350871 |
 | 0.05% | 0 | — |
 | 0.10% | 0 | — |
 | 0.20% | 0 | — |
@@ -158,6 +158,6 @@ Total de muestras: **465**
 
 | Par | Muestras | Positivas | Máx. bruto | Mediana |
 |---|---:|---:|---:|---:|
-| BTC/USDT | 155 | 10 | 0.014527% | -0.008510% |
-| ETH/USDT | 155 | 6 | 0.011667% | -0.011026% |
-| SOL/USDT | 155 | 0 | -0.016784% | -0.033580% |
+| BTC/USDT | 172 | 8 | 0.020379% | -0.011520% |
+| ETH/USDT | 172 | 4 | 0.022847% | -0.012075% |
+| SOL/USDT | 172 | 0 | 0.000000% | -0.033261% |
